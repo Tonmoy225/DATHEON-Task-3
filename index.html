@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skycast | Live weather dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-sky="default">
+<main>
+  <header>
+    <h1>Skycast</h1>
+    <form id="search">
+      <input id="city" placeholder="Search for a city" aria-label="City name" required>
+      <button>Search</button>
+    </form>
+  </header>
+  <form id="keyForm" class="panel" hidden>
+    <label for="key">Enter your OpenWeatherMap API key. It is saved only in this browser.</label>
+    <input id="key" type="password" required>
+    <button>Save key</button>
+  </form>
+  <p id="status" role="status">Search for a city to see its weather.</p>
+  <div id="spinner" aria-label="Loading" hidden></div>
+  <div id="result" hidden>
+    <section class="panel current">
+      <div>
+        <h2 id="place"></h2>
+        <p id="time"></p>
+        <p id="temp"></p>
+        <p id="condition"></p>
+      </div>
+      <div id="icon" aria-hidden="true"></div>
+    </section>
+    <dl id="metrics"></dl>
+    <h3>5-day forecast</h3>
+    <div id="forecast"></div>
+  </div>
+</main>
+</body>
+</html>

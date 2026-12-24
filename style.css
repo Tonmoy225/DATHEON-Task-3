@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:1rem/1.5 Manrope,system-ui,sans-serif;color:#fff;background:linear-gradient(160deg,#17233f,#2d4776) fixed}
+body[data-sky=clear]{background-image:linear-gradient(160deg,#0b5394,#1f7ab8)}
+body[data-sky=clouds]{background-image:linear-gradient(160deg,#3b4a5f,#60728a)}
+body[data-sky=rain]{background-image:linear-gradient(160deg,#152536,#2f5268)}
+body[data-sky=night]{background-image:linear-gradient(160deg,#070b1c,#232858)}
+main{width:min(860px,100% - 32px);margin:auto;padding:32px 0}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+h1,h2{margin:0}
+form{display:flex;flex-wrap:wrap;gap:8px}
+#search{flex:0 1 420px}
+input{flex:1;min-width:0;font:inherit;padding:11px 14px;border:0;border-radius:10px;background:#fff;color:#14213d}
+button{font:inherit;font-weight:800;padding:11px 18px;border:0;border-radius:10px;background:#14213d;color:#fff;cursor:pointer}
+[hidden]{display:none!important}
+.panel,#metrics div,.day{background:rgb(255 255 255/.12);border:1px solid rgb(255 255 255/.2);border-radius:16px}
+.panel{padding:24px;margin-top:24px}
+label{width:100%}
+.current{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.current p{margin:0}
+#temp{font-size:clamp(3.5rem,14vw,6rem);font-weight:800;line-height:1.2}
+#condition{text-transform:capitalize;font-size:1.2rem}
+#icon{font-size:clamp(4rem,18vw,8rem);line-height:1}
+#metrics{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 28px}
+#metrics div{flex:1 1 150px;padding:14px 18px}
+dd{margin:0;font-size:1.4rem;font-weight:800}
+#forecast{display:flex;flex-wrap:wrap;gap:12px}
+.day{flex:1 1 130px;text-align:center;padding:14px}
+.day span{display:block;font-size:2.2rem}
+#spinner{width:44px;height:44px;margin:24px auto;border:4px solid #fff4;border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
